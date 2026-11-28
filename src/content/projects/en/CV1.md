@@ -5,11 +5,15 @@ image: /images/CV1/1.png
 category: ImageProcessing
 ---
 
-## Project Background
+## Project Overview
 
-This project focuses on the appearance inspection of automotive exhaust-related components. Industrial cameras are used for image acquisition, combined with OpenCV image processing and AI-based defect detection models to automatically inspect and evaluate specified areas.
+I joined this project during the initial Proof of Concept (POC) stage, focusing on the development of a computer vision and AI-based inspection solution for automotive exhaust pipe components.
 
-The project is mainly developed using C++ and AI, implementing a complete visual inspection process from image preprocessing and inspection area extraction to AI inference and detection result output.
+During the POC phase, I conducted technical evaluations of industrial cameras, lighting configurations, and image processing algorithms to validate the feasibility of visual defect detection. The findings provided a technical foundation for defining the solution for the subsequent full-scale project.
+
+Following successful progress during the initial validation phase, the project was awarded a formal customer order and proceeded to full-scale development. I continued contributing to the project, taking responsibility for C++ image processing development, AI model training and optimization, and participating in the integration of AI inference interfaces.
+
+The project provided end-to-end exposure to the transition from initial technical feasibility validation and customer order acquisition to full-scale development and project handover.
 
 ## Tech Stack
 
