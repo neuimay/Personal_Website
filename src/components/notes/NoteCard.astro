@@ -25,7 +25,11 @@ const pureSlug = entry.slug.replace(/^en\//, '')
   
     <a href={getLocalizedPath(`/notes/${pureSlug}`, lang)} class="note-card-body flex-1 border border-primary/50 rounded-lg overflow-hidden hover:border-accent/50 transition-colors">
       {entry.data.cover && (
-        <img src={entry.data.cover} alt={entry.data.title} class="w-full aspect-[16/3] object-cover" loading="lazy" />
+        <div class="note-cover">
+          <div class="note-cover-inner">
+            <img src={entry.data.cover} alt={entry.data.title} class="w-full aspect-[16/3] object-cover" loading="lazy" />
+          </div>
+        </div>
       )}
   
       <div class="p-5">
@@ -50,3 +54,20 @@ const pureSlug = entry.slug.replace(/^en\//, '')
       </div>
     </a>
   </div>
+
+<style>
+  .note-cover {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+  }
+
+  .note-card-body:hover .note-cover {
+    grid-template-rows: 1fr;
+  }
+
+  .note-cover-inner {
+    min-height: 0;
+    overflow: hidden;
+  }
+</style>
