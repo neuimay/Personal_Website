@@ -1,5 +1,5 @@
 ---
-title: '爱尔兰留学回忆录（一）'
+title: '爱尔兰回忆录（一）'
 date: 2026-11-29
 summary: '留学生活'
 tags: [life, study, overseas, ireland, europe]
