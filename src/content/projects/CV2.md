@@ -334,8 +334,6 @@ category: ImageProcessing
 - Detection Result Evaluation
 - Algorithm Parameter Optimization
 
----
-
 ## 11. 项目总结（Project Summary）
 
 本项目是一次以实际工业产品为对象的计算机视觉研发实践。

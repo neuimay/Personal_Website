@@ -1,5 +1,5 @@
 ---
-title: Shaft Measurement | Camera Calibration
+title: Shaft Measurement | Calibration
 description: Participated in an internal machine vision study for dimensional measurement of precision industrial shafts. Captured multi-angle images using a chessboard calibration pattern and implemented camera calibration, intrinsic parameter estimation, and image undistortion using C++ and OpenCV. Explored the impact of camera calibration on the accuracy of vision-based dimensional measurement.
 image: /images/CV4/cover.png
 category: ImageProcessing

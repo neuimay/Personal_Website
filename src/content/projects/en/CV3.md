@@ -1,5 +1,5 @@
 ---
-title: Shaft Surface Inspection
+title: Shaft Surface Inspection | POC
 description: A proof-of-concept study exploring machine vision inspection for industrial shaft components. The project covers industrial imaging validation, rule-based image processing, and AI-based defect detection for cast porosity and surface scratches, including image acquisition, region-based processing, model training, and evaluation of detection performance and technical limitations.
 image: /images/CV3/cover.jpg
 category: ImageProcessing
