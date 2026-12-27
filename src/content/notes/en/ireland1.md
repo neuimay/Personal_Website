@@ -1,5 +1,5 @@
 ---
-title: 'Memories of living in Ireland (Part I)'
+title: 'My Memories of Ireland (Part I)'
 date: 2026-11-29
 summary: 'Looking back on my time studying and living in Ireland.'
 tags: [life, study, overseas, ireland, europe]

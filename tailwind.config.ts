@@ -1,7 +1,8 @@
 import type { Config } from 'tailwindcss'
 
 const config: Config = {
-  content: ['./src/**/*.{astro,ts,tsx,js,jsx}'],
+  // content: ['./src/**/*.{astro,ts,tsx,js,jsx}'],
+  content: ['./src/**/*.{js,jsx,ts,tsx,astro,md,mdx}'],
   darkMode: ['selector', '[data-theme="dark"]'],
   theme: {
     fontFamily: {
